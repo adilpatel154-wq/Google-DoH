@@ -1,0 +1,17 @@
+bind_host: 0.0.0.0
+dns:
+  port: 53
+  protection_enabled: true
+  upstream_dns:
+    - https://dns.google/dns-query
+  bootstrap_dns:
+    - 8.8.8.8
+    - 8.8.4.4
+http:
+  port: 3000
+  bind_host: 0.0.0.0
+filters:
+  enabled: true
+  blocking_mode: classic
+  blocklists:
+    - https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
